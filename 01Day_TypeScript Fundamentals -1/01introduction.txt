@@ -1,0 +1,101 @@
+Introduction to TypeScript
+
+
+Installation:
+Create a Project Folder
+npm install typescript --save-dev
+npx tsc filename
+
+Create the 1st filename.ts file >> into.ts
+
+tsc filename.ts
+TypeScript cannot run directly in the browser or Node.js without compilation.
+After compilation, a new file is created:
+filename.js
+
+Introduction to TypeScript
+What is TypeScript?
+TypeScript is a superset of JavaScript developed by Microsoft.
+
+
+That means:
+All JavaScript code is valid TypeScript
+TypeScript adds extra features on top of JavaScript
+The main feature is static typing
+ex: 
+Old Phone & new Phone
+so here , old phone is JavaScript & new phone is TypeScript becasue the new phone can have all the features of the old phone and also some extra features.
+So therefore we can say that New Phone is a superset of the Old Phone.
+
+
+Simple Definition
+TypeScript helps developers write safer and more maintainable JavaScript code by checking types before the code runs.
+
+Why do we need TypeScript?
+
+In JavaScript, variables can hold any type of value, and mistakes are often found only at runtime.
+let age = 25;
+age = "twenty five";
+
+console.log(age.toUpperCase()); 
+
+This may create confusion because age started as a number and later became a string.
+In large applications, such issues become harder to track.
+
+In TypeScript, types are declared before the code is executed.
+let age: number = 25;
+age = 30;
+// age = "twenty five"; // Error
+
+
+Benefits of TypeScript
+Detects errors early
+Improves code readability
+Makes refactoring easier
+Better support in editors like VS Code
+Good for large-scale applications
+Helps teams collaborate better
+
+
+| JavaScript               | TypeScript                        |
+| ------------------------ | --------------------------------- |
+| Dynamically typed        | Statically typed                  |
+| Errors mostly at runtime | Many errors caught before runtime |
+| Easier for small scripts | Better for large applications     |
+| No type checking         | Type checking available           |
+
+
+JavaScript says: “Enter anything”
+TypeScript says: “Enter only a number here, only text there”
+
+
+Variables in TypeScript >> same like JS
+let
+const
+var (less preferred)
+
+let studentName: string = "Asha";
+const course: string = "TypeScript";
+let isActive: boolean = true;
+let age: number = 25;
+let price: number = 99.99;
+
+Type Inference
+TypeScript can automatically guess the type based on the assigned value.
+let company = "OpenAI";
+let score = 95;
+let passed = true;
+
+TypeScript infers:
+company as string
+score as number
+passed as boolean
+
+If TypeScript can clearly infer the type, explicit annotation is optional.
+
+Annotation:
+let userName: string = "Ram";
+
+Inference:
+let userName = "Ram";
+
