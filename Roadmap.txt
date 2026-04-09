@@ -1,0 +1,25 @@
+15. TypeScript Fundamentals -1
+Introduction to TypeScript
+TypeScript Basics
+Type Annotations
+
+>Installation & Execution
+>What is Typescript
+>Need of TypeScript
+>Benefits of TypeScript
+>Variables in TypeScript
+>Type Inference
+>Annotation
+>Types in Typescript ()
+
+
+
+16. TypeScript Fundamentals -2
+Object Types
+Optional & Readonly Properties
+
+17. TypeScript Fundamentals-3
+Functions with TypeScript
+Generics Basics
+Classes in TypeScript
+

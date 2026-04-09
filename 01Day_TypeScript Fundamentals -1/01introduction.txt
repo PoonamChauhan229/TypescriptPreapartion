@@ -99,3 +99,25 @@ let userName: string = "Ram";
 Inference:
 let userName = "Ram";
 
+Types in Typescript
+Primitive Types
+    string
+    number
+    boolean
+    null & undefined
+Special Types
+    any
+    unknown
+    void
+    never
+Arrays
+    number[]
+    Array<string>
+Tuples
+    Fixed-length arrays
+Enums
+    Numeric enums
+    String enums
+
+
+https://chatgpt.com/c/69d7c45e-a1f8-8320-8003-2aa7950631da
